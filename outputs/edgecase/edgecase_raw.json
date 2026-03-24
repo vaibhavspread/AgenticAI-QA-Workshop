@@ -1,0 +1,65 @@
+[
+    {
+        "id": "TC-EC-001",
+        "title": "Login with empty email and password",
+        "steps": ["Navigate to login page", "Leave email and password fields empty", "Click login"],
+        "expected": "Error message indicating fields cannot be empty",
+        "priority": "High"
+    },
+    {
+        "id": "TC-EC-002",
+        "title": "Login with invalid email format",
+        "steps": ["Navigate to login page", "Enter invalid email format", "Enter valid password", "Click login"],
+        "expected": "Error message indicating invalid email format",
+        "priority": "Medium"
+    },
+    {
+        "id": "TC-EC-003",
+        "title": "Login with incorrect password three times",
+        "steps": ["Navigate to login page", "Enter valid email", "Enter incorrect password", "Click login", "Repeat twice more"],
+        "expected": "Account locked for 10 minutes after third failed attempt",
+        "priority": "High"
+    },
+    {
+        "id": "TC-EC-004",
+        "title": "Login after account lock period",
+        "steps": ["Wait for 10 minutes after account lock", "Navigate to login page", "Enter valid email", "Enter correct password", "Click login"],
+        "expected": "Successful login and redirection to dashboard",
+        "priority": "Medium"
+    },
+    {
+        "id": "TC-EC-005",
+        "title": "Login with SQL injection in email field",
+        "steps": ["Navigate to login page", "Enter SQL injection string in email", "Enter valid password", "Click login"],
+        "expected": "Error message indicating invalid credentials or system error handling",
+        "priority": "High"
+    },
+    {
+        "id": "TC-EC-006",
+        "title": "Login with excessively long email",
+        "steps": ["Navigate to login page", "Enter email with 256 characters", "Enter valid password", "Click login"],
+        "expected": "Error message indicating email exceeds maximum length",
+        "priority": "Medium"
+    },
+    {
+        "id": "TC-EC-007",
+        "title": "Simultaneous login attempts from multiple devices",
+        "steps": ["Initiate login from device A with valid credentials", "Simultaneously initiate login from device B with valid credentials"],
+        "expected": "Both logins succeed or one fails with session conflict error",
+        "priority": "Low"
+    },
+    {
+        "id": "TC-EC-008",
+        "title": "Reset password with unregistered email",
+        "steps": ["Click 'Forgot Password' link", "Enter unregistered email", "Submit request"],
+        "expected": "Error message indicating email not found",
+        "priority": "Medium"
+    },
+    {
+        "id": "TC-EC-009",
+        "title": "Login with password containing special characters",
+        "steps": ["Navigate to login page", "Enter valid email", "Enter password with special characters", "Click login"],
+        "expected": "Successful login and redirection to dashboard",
+        "priority": "Low"
+    }
+]

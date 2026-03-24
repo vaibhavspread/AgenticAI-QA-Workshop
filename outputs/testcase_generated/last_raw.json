@@ -1,58 +1,58 @@
- [
+[
   {
     "id": "TC-001",
-    "title": "Valid Login with Correct Credentials",
-    "steps": ["Enter valid email", "Enter valid password", "Click on 'Login' button"],
-    "expected": "'Successful login. Redirected to dashboard.'",
+    "title": "Search for flights",
+    "steps": ["Open flight booking system", "Enter source", "Enter destination", "Select date", "Click search"],
+    "expected": "Available flights are displayed",
     "priority": "High"
   },
   {
     "id": "TC-002",
-    "title": "Invalid Login with Incorrect Password (1st attempt)",
-    "steps": ["Enter valid email", "Enter incorrect password", "Click on 'Login' button"],
-    "expected": "'Incorrect password. Please try again.'",
+    "title": "Display flight details",
+    "steps": ["Search for flights", "View available flights"],
+    "expected": "Flights displayed with prices and seat classes",
     "priority": "High"
   },
   {
     "id": "TC-003",
-    "title": "Invalid Login with Incorrect Password (2nd attempt)",
-    "steps": ["Enter valid email", "Enter incorrect password", "Click on 'Login' button"],
-    "expected": "'Incorrect password. Please try again.'",
-    "priority": "High"
+    "title": "Select seats during booking",
+    "steps": ["Search for flights", "Select a flight", "Choose seat from available options", "Click continue"],
+    "expected": "Seat selection is confirmed",
+    "priority": "Medium"
   },
   {
     "id": "TC-004",
-    "title": "Invalid Login with Incorrect Password (3rd attempt)",
-    "steps": ["Enter valid email", "Enter incorrect password", "Click on 'Login' button"],
-    "expected": "'Account locked for 10 minutes due to multiple failed login attempts.'",
+    "title": "Process payment",
+    "steps": ["Select flight and seat", "Enter payment details", "Click pay"],
+    "expected": "Payment is processed successfully",
     "priority": "High"
   },
   {
     "id": "TC-005",
-    "title": "Invalid Login with Incorrect Email",
-    "steps": ["Enter incorrect email", "Enter valid password", "Click on 'Login' button"],
-    "expected": "'Incorrect email or password. Please check and try again.'",
+    "title": "Handle payment failure",
+    "steps": ["Select flight and seat", "Enter invalid payment details", "Click pay"],
+    "expected": "Error message displayed, option to retry payment",
     "priority": "High"
   },
   {
     "id": "TC-006",
-    "title": "Password Reset via 'Forgot Password' link",
-    "steps": ["Click on 'Forgot Password' link", "Enter registered email", "Follow password reset instructions"],
-    "expected": "'A password reset email has been sent to your registered email.'",
-    "priority": "High"
-  },
-  {
-    "id": "TC-007",
-    "title": "Successful Redirect to Dashboard after Login",
-    "steps": ["Enter valid email", "Enter valid password", "Click on 'Login' button"],
-    "expected": "'Successfully logged in. Redirected to dashboard.'",
+    "title": "Send booking confirmation email",
+    "steps": ["Complete payment successfully", "Check email inbox"],
+    "expected": "Booking confirmation email is received",
     "priority": "Medium"
   },
   {
-    "id": "TC-008",
-    "title": "Error Message for Invalid Credentials",
-    "steps": ["Enter invalid email", "Enter invalid password", "Click on 'Login' button"],
-    "expected": "'Incorrect email or password. Please check and try again.'",
+    "id": "TC-007",
+    "title": "Verify seat availability",
+    "steps": ["Search for flights", "Select a flight", "Choose seat", "Attempt to select the same seat again"],
+    "expected": "Seat is marked as unavailable for other users",
     "priority": "Low"
+  },
+  {
+    "id": "TC-008",
+    "title": "Check payment options",
+    "steps": ["Select flight and seat", "Go to payment page"],
+    "expected": "Credit card, debit card, and digital wallet options are available",
+    "priority": "Medium"
   }
 ]

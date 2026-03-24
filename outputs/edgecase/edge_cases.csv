@@ -1,0 +1,10 @@
+TestID,Title,Steps,Expected,Priority
+TC-EC-001,Login with empty email and password,Navigate to login page | Leave email and password fields empty | Click login,Error message indicating fields cannot be empty,High
+TC-EC-002,Login with invalid email format,Navigate to login page | Enter invalid email format | Enter valid password | Click login,Error message indicating invalid email format,Medium
+TC-EC-003,Login with incorrect password three times,Navigate to login page | Enter valid email | Enter incorrect password | Click login | Repeat twice more,Account locked for 10 minutes after third failed attempt,High
+TC-EC-004,Login after account lock period,Wait for 10 minutes after account lock | Navigate to login page | Enter valid email | Enter correct password | Click login,Successful login and redirection to dashboard,Medium
+TC-EC-005,Login with SQL injection in email field,Navigate to login page | Enter SQL injection string in email | Enter valid password | Click login,Error message indicating invalid credentials or system error handling,High
+TC-EC-006,Login with excessively long email,Navigate to login page | Enter email with 256 characters | Enter valid password | Click login,Error message indicating email exceeds maximum length,Medium
+TC-EC-007,Simultaneous login attempts from multiple devices,Initiate login from device A with valid credentials | Simultaneously initiate login from device B with valid credentials,Both logins succeed or one fails with session conflict error,Low
+TC-EC-008,Reset password with unregistered email,Click 'Forgot Password' link | Enter unregistered email | Submit request,Error message indicating email not found,Medium
+TC-EC-009,Login with password containing special characters,Navigate to login page | Enter valid email | Enter password with special characters | Click login,Successful login and redirection to dashboard,Low
